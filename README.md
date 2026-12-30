@@ -2,6 +2,19 @@
 
 A custom [Superlogical Rex](https://www.superlogical.com/rex) pane built with [RexKit](https://github.com/ZBGC/rexkit) showing live **ZEC** price, multi-timeframe changes, a 7-day sparkline, **Zcash** network activity, recent blocks, and shielded pool metrics.
 
+![Zcash (ZEC) Rex pane overview](screenshots/overview.png)
+
+## Screenshots
+
+### Wide Overview (`120×40`)
+![Zcash (ZEC) wide dashboard](screenshots/wide.png)
+
+### Blocks & Mempool (`2`)
+![Zcash recent blocks and mempool](screenshots/blocks.png)
+
+### Shielded Pools & Node Clients (`3`)
+![Zcash shielded pools breakdown](screenshots/pools.png)
+
 ## Features
 
 - **Overview tab (`1`)**: Spot price (USD & BTC), 1h / 24h / 7d / 30d changes, 24h range bar, market cap & 24h volume, 7-day SVG area sparkline, key network metrics, shielded pool bar, and recent blocks preview. Responsive across wide, default, and narrow/phone pane sizes.
